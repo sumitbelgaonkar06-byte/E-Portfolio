@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sumit Belgaonkar - Computer Science Engineering Student E-Portfolio. Dedicated to Software Development, Problem Solving, and Technology. View projects, skills, and resume.">
+    <meta name="keywords" content="Sumit Belgaonkar, Portfolio, Computer Science Engineering, Software Developer, C Programming, Web Development">
+    <meta name="author" content="Sumit Belgaonkar">
+    
+    <title>Sumit Belgaonkar | CSE Student Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Professional Loading Screen (Preloader) -->
+    <div class="loader-container" id="loader">
+        <div class="loader-logo">SUMIT<span>.</span></div>
+        <div class="loader-spinner-wrapper">
+            <div class="loader-spinner"></div>
+            <div class="loader-spinner-inner"></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="header" id="header">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo">
+                SUMIT<span class="logo-dot"></span>
+            </a>
+            
+            <!-- Desktop / Mobile Drawer Navigation Links -->
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Certifications</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div style="display: flex; align-items: center; gap: 16px; z-index: 1010;">
+                <!-- Light/Dark Mode Toggle Button -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle layout theme">
+                    <!-- Sun SVG (for Light Mode) -->
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <!-- Moon SVG (for Dark Mode) -->
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="burger-menu" id="burgerMenu" aria-label="Open mobile navigation menu">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-glow-1"></div>
+        <div class="hero-glow-2"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-greeting">HELLO WORLD, I'M</span>
+                <h1 class="hero-title">Sumit Belgaonkar</h1>
+                <div class="hero-subtitle">
+                    I am a <span id="typed-text" class="text-gradient"></span>
+                    <span class="typing-cursor"></span>
+                </div>
+                <p class="hero-description">
+                    Passionate about Software Development, Problem Solving, and Technology. I specialize in building highly structured systems, designing clean algorithms, and creating responsive digital experiences.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="hero-image-container">
+                    <div class="hero-image-inner">
+                        <!-- Custom Decorative Terminal/Code SVG -->
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="3" width="20" height="18" rx="2" ry="2" />
+                            <line x1="2" y1="9" x2="22" y2="9" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <path d="M6 6h1M9 6h1M12 6h1" />
+                            <path d="M7 13l3 3-3 3M13 17h4" />
+                        </svg>
+                        <p>&lt;Developer /&gt;</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="section reveal" id="about">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Get to know me</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am currently pursuing a degree in Computer Science Engineering. From my initial steps writing syntax to designing complex data pipelines, I have cultivated a deep passion for understanding the inner workings of software and operating systems.
+                    </p>
+                    <p>
+                        My career objective is to leverage my programming skills, algorithmic thinking, and analytical tools in a collaborative software development environment. I aim to contribute to high-impact products while actively learning and adapting to next-generation paradigms.
+                    </p>
+                    <p>
+                        When I'm not writing code, I love solving logic puzzles, analyzing system performance, exploring open-source repositories, and keeping up with the latest technological developments.
+                    </p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="250">0</span>
+                        <span class="stat-label">LeetCode Problems Solved</span>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="10">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="85">0</span>
+                        <span class="stat-label">Academic Score (%)</span>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="1500">0</span>
+                        <span class="stat-label">Hours of Coding</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section class="section reveal" id="education">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">My academic history</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <span class="timeline-date">2022 - 2026</span>
+                        <h3 class="timeline-degree">Bachelor of Engineering in CSE</h3>
+                        <p class="timeline-institution">KLS Gogte Institute of Technology</p>
+                        <p class="timeline-details">
+                            Affiliated to Visvesvaraya Technological University. Focused on Core Computer Science concepts including Data Structures, Design & Analysis of Algorithms, Operating Systems, and DBMS.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h3 class="timeline-degree">Pre-University Education (Science)</h3>
+                        <p class="timeline-institution">Govindram Seksaria Science College</p>
+                        <p class="timeline-details">
+                            Specialized in Physics, Chemistry, Mathematics, and Computer Science. Built a strong analytical foundation in mathematical logic and fundamental physics.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-content">
+                        <span class="timeline-date">2020</span>
+                        <h3 class="timeline-degree">Secondary School Education</h3>
+                        <p class="timeline-institution">St. Paul's High School</p>
+                        <p class="timeline-details">
+                            Completed basic schooling with honors. Discovered initial interest in technology and computational logic through elementary programming tasks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section class="section reveal" id="skills">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">What I work with</span>
+                <h2 class="section-title">Skills & Technologies</h2>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill 1: C Programming -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 8.03-4.08l-1.63-1A8 8 0 1 1 12 4c2.2 0 4.2.9 5.6 2.4l1.63-1A10 10 0 0 0 12 2z"/></svg>
+                        </div>
+                        <h3 class="skill-title">C Programming</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 2: Data Structures -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><line x1="12" y1="8" x2="6.5" y2="16.5"/><line x1="12" y1="8" x2="17.5" y2="16.5"/></svg>
+                        </div>
+                        <h3 class="skill-title">Data Structures</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 3: HTML -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+                        </div>
+                        <h3 class="skill-title">HTML</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="95%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 4: CSS -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 3.8l7.2 14.4H4.8L12 5.8z"/></svg>
+                        </div>
+                        <h3 class="skill-title">CSS</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 5: JavaScript -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm12.5 13c0-1.5-1-2.5-3-3v-.5c.8 0 1.5-.7 1.5-1.5 0-1.2-1-2-2.5-2H8v8h4c2 0 3-1 3-3z"/></svg>
+                        </div>
+                        <h3 class="skill-title">JavaScript</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 6: Git -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M18 10a3 3 0 1 0-3-3 3 3 0 0 0 3 3zM6 14a3 3 0 1 0 3 3 3 3 0 0 0-3-3zm6-2a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-1.3 0-2.4-.8-2.8-2H9v2a1 1 0 0 0 2 0zm6-4a5 5 0 0 0-4.8 3.5 1 1 0 0 0-.2 1.5 1 1 0 0 0 1 .8h2.3a3 3 0 0 1 2.7-2.8z"/></svg>
+                        </div>
+                        <h3 class="skill-title">Git</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 7: GitHub -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </div>
+                        <h3 class="skill-title">GitHub</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill 8: Problem Solving -->
+                <div class="glass-card skill-card">
+                    <div class="skill-card-header">
+                        <div class="skill-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.5 1.5M14.5 22A2.5 2.5 0 0 0 12 19.5v-15A2.5 2.5 0 0 0 16.5 3"/></svg>
+                        </div>
+                        <h3 class="skill-title">Problem Solving</h3>
+                    </div>
+                    <div class="skill-level-container">
+                        <div class="skill-level-labels">
+                            <span>Proficiency</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-progress-bar-bg">
+                            <div class="skill-progress-bar-fill" data-width="95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section class="section reveal" id="projects">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Showcase of my work</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            
+            <!-- Category Filter Buttons -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="c-lang">C Programming</button>
+                <button class="filter-btn" data-filter="web-dev">Web Development</button>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: 2D Graphics Editor (C Programming) -->
+                <div class="glass-card project-card" data-category="c-lang">
+                    <div class="project-image-box">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                <circle cx="8.5" cy="8.5" r="1.5" />
+                                <polyline points="21 15 16 10 5 21" />
+                            </svg>
+                            <p>2D Editor Render</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">C Programming</span>
+                            <span class="project-tag">Graphics.h</span>
+                            <span class="project-tag">Algorithms</span>
+                        </div>
+                        <h3 class="project-title">2D Graphics Editor</h3>
+                        <p class="project-description">
+                            A custom lightweight application written in C to draw, render, and manipulate basic 2D geometric shapes. Implemented Bresenham's line and circle algorithms alongside custom matrix translations and scaling operations.
+                        </p>
+                        <div class="project-actions">
+                            <a href="#" class="btn btn-secondary" target="_blank" rel="noopener">Demo Placeholder</a>
+                            <a href="https://github.com" class="btn btn-primary" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                <span>Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Custom Web Portfolio (Web Dev) -->
+                <div class="glass-card project-card" data-category="web-dev">
+                    <div class="project-image-box">
+                        <div class="project-image-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="2" y1="10" x2="22" y2="10"/>
+                                <path d="M12 17v4M8 21h8"/>
+                            </svg>
+                            <p>E-Portfolio Render</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">Vanilla JS</span>
+                        </div>
+                        <h3 class="project-title">Responsive E-Portfolio</h3>
+                        <p class="project-description">
+                            A state-of-the-art developer landing page showcasing dark/light mode toggling, typing animation sequence, clean scroll animations, CSS grid styling, and real-time JavaScript validation.
+                        </p>
+                        <div class="project-actions">
+                            <a href="#" class="btn btn-secondary">Live View</a>
+                            <a href="https://github.com" class="btn btn-primary" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                <span>Code</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Achievements & Certifications Section -->
+    <section class="section reveal" id="achievements">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Certificates & accomplishments</span>
+                <h2 class="section-title">Achievements</h2>
+            </div>
+            
+            <div class="achievements-grid">
+                <!-- Achievement 1 -->
+                <div class="glass-card achievement-card">
+                    <div class="achievement-badge-box">
+                        <svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                    </div>
+                    <h3 class="achievement-title">NPTEL Certificate: Programming in C</h3>
+                    <p class="achievement-issuer">Issued by IIT Madras / NPTEL</p>
+                    <p class="achievement-desc">
+                        Successfully finished online curriculum in structural C paradigms, memory manipulation, structures, and pointer handling logic with an Elite certificate score.
+                    </p>
+                </div>
+
+                <!-- Achievement 2 (Future Placeholder) -->
+                <div class="glass-card achievement-card">
+                    <div class="achievement-badge-box">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                    </div>
+                    <h3 class="achievement-title">Global Certification</h3>
+                    <p class="achievement-issuer">Future Placement Certificate</p>
+                    <p class="achievement-desc">
+                        Placeholder for upcoming cloud engineering (AWS/Azure) or advanced algorithms course credentials to be detailed upon official verification.
+                    </p>
+                </div>
+
+                <!-- Achievement 3 (Future Placeholder) -->
+                <div class="glass-card achievement-card">
+                    <div class="achievement-badge-box">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h3 class="achievement-title">Hackathon Recognition</h3>
+                    <p class="achievement-issuer">Institutional Event</p>
+                    <p class="achievement-desc">
+                        Pending review details for local code-sprint accomplishments and team-level software project builds.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Resume Section -->
+    <section class="section reveal resume-section" id="resume">
+        <div class="container resume-grid">
+            <div class="resume-details">
+                <span class="section-subtitle">Curriculum Vitae</span>
+                <h3>Interested in hiring me?</h3>
+                <p>
+                    View my comprehensive educational record, academic projects, technical proficiencies, and extra-curricular credentials structured in a layout designed for recruitment managers and recruiters.
+                </p>
+                <!-- Download Action Button -->
+                <a href="#" class="btn btn-primary" id="downloadResumeBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    <span>Download Full Resume</span>
+                </a>
+            </div>
+            
+            <div class="resume-preview-box">
+                <!-- CSS Interactive Mock Resume Preview Card -->
+                <div class="glass-card resume-preview-card">
+                    <div class="resume-preview-header">
+                        <h4 class="resume-preview-name">SUMIT BELGAONKAR</h4>
+                        <span class="resume-preview-title">Computer Science Engineering Student</span>
+                    </div>
+                    <div class="resume-preview-body">
+                        <div>
+                            <h5 class="resume-preview-section-title">Skills Overview</h5>
+                            <div class="resume-preview-bar-row">
+                                <div class="resume-preview-dummy-text medium"></div>
+                                <div class="resume-preview-dummy-text"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="resume-preview-section-title">Education Highlights</h5>
+                            <div class="resume-preview-bar-row">
+                                <div class="resume-preview-dummy-text"></div>
+                                <div class="resume-preview-dummy-text short"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="resume-preview-section-title">Academic Works</h5>
+                            <div class="resume-preview-bar-row">
+                                <div class="resume-preview-dummy-text medium"></div>
+                                <div class="resume-preview-dummy-text"></div>
+                                <div class="resume-preview-dummy-text short"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section class="section reveal" id="contact">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Get in touch</span>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact info cards with clipboard capability -->
+                <div class="contact-info-cards">
+                    <!-- Email Card -->
+                    <div class="glass-card contact-info-card" id="emailCard" data-copy="sumit.belgaonkar@email.com">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-info-details">
+                            <h4>Email Me</h4>
+                            <p id="emailText">sumit.belgaonkar@email.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Phone Card -->
+                    <div class="glass-card contact-info-card" id="phoneCard" data-copy="+91 98765 43210">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-info-details">
+                            <h4>Call Me</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn Link -->
+                    <a href="https://linkedin.com" class="glass-card contact-info-card" target="_blank" rel="noopener" id="linkedinCard">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </div>
+                        <div class="contact-info-details">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/sumit-belgaonkar</p>
+                        </div>
+                    </a>
+
+                    <!-- GitHub Link -->
+                    <a href="https://github.com" class="glass-card contact-info-card" target="_blank" rel="noopener" id="githubCard">
+                        <div class="contact-info-icon">
+                            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </div>
+                        <div class="contact-info-details">
+                            <h4>GitHub</h4>
+                            <p>github.com/sumit-belgaonkar</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Interactive validated contact form -->
+                <div class="glass-card contact-form-card">
+                    <div class="form-status-msg" id="formStatus"></div>
+                    <form id="contactForm" novalidate>
+                        <!-- Name Input -->
+                        <div class="form-group">
+                            <input type="text" id="formName" class="form-input" placeholder=" " required>
+                            <label for="formName" class="form-label">Your Name</label>
+                            <div class="form-error-msg" id="nameError">Please enter your name (minimum 2 characters).</div>
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="form-group">
+                            <input type="email" id="formEmail" class="form-input" placeholder=" " required>
+                            <label for="formEmail" class="form-label">Your Email</label>
+                            <div class="form-error-msg" id="emailError">Please enter a valid email address.</div>
+                        </div>
+
+                        <!-- Subject Input -->
+                        <div class="form-group">
+                            <input type="text" id="formSubject" class="form-input" placeholder=" " required>
+                            <label for="formSubject" class="form-label">Subject</label>
+                            <div class="form-error-msg" id="subjectError">Please specify a subject (minimum 4 characters).</div>
+                        </div>
+
+                        <!-- Message TextArea -->
+                        <div class="form-group">
+                            <textarea id="formMessage" class="form-input form-textarea" placeholder=" " required></textarea>
+                            <label for="formMessage" class="form-label">Your Message</label>
+                            <div class="form-error-msg" id="messageError">Please type a message (minimum 10 characters).</div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer Section -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">
+                SUMIT<span class="logo-dot"></span>
+            </a>
+            
+            <nav class="footer-nav">
+                <a href="#home" class="footer-nav-link">Home</a>
+                <a href="#about" class="footer-nav-link">About</a>
+                <a href="#education" class="footer-nav-link">Education</a>
+                <a href="#skills" class="footer-nav-link">Skills</a>
+                <a href="#projects" class="footer-nav-link">Projects</a>
+                <a href="#contact" class="footer-nav-link">Contact</a>
+            </nav>
+
+            <div class="social-links">
+                <a href="https://github.com" class="social-icon" target="_blank" rel="noopener" aria-label="Visit GitHub Profile">
+                    <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+                <a href="https://linkedin.com" class="social-icon" target="_blank" rel="noopener" aria-label="Visit LinkedIn Profile">
+                    <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="mailto:sumit.belgaonkar@email.com" class="social-icon" aria-label="Send Email">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </a>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2026 Sumit Belgaonkar. All Rights Reserved. Crafted with care using HTML, CSS, and JS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Floating Button -->
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Scroll back to top of page">
+        <svg viewBox="0 0 24 24">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
